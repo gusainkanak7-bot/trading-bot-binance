@@ -1,0 +1,4 @@
+2026-04-15 17:07:25,161 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-04-15 17:07:26,479 - ERROR - Error: APIError(code=-2014): API-key format invalid.
+2026-04-15 17:08:39,039 - INFO - Placing order: BTCUSDT SELL LIMIT 0.001 60000.0
+2026-04-15 17:08:39,734 - ERROR - Error: APIError(code=-2014): API-key format invalid.
